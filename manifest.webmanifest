@@ -1,6 +1,6 @@
 {
-    "name": "Олександрія | Кірово",
-    "short_name": "Кірово",
+    "name": "AlexNews",
+    "short_name": "AlexNews",
     "description": "Історія, райони та життя міста Олександрія",
     "start_url": "./index.html",
     "scope": "./",
