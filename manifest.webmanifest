@@ -1,0 +1,17 @@
+{
+    "name": "Олександрія | Кірово",
+    "short_name": "Кірово",
+    "description": "Історія, райони та життя міста Олександрія",
+    "start_url": "./index.html",
+    "scope": "./",
+    "display": "standalone",
+    "background_color": "#101510",
+    "theme_color": "#101510",
+    "icons": [
+        {
+            "src": "photo_2026-12-29_23-47-58.jpg",
+            "sizes": "any",
+            "type": "image/jpeg"
+        }
+    ]
+}
