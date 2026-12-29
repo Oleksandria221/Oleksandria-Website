@@ -1,0 +1,403 @@
+
+/* ОБЩИЕ НАСТРОЙКИ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #101510;
+    color: #eeeeee;
+    font-family: Arial, sans-serif;
+}
+
+/* ШАПКА */
+
+header {
+    min-height: 75px;
+    background: #080d09;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 8%;
+    border-bottom: 1px solid #244b30;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: bold;
+    color: white;
+}
+
+.logo span {
+    color: #36a65b;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: #cccccc;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #36c66a;
+}
+
+/* ГОЛОВНИЙ ЕКРАН */
+
+.hero {
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+    padding: 60px 10%;
+    background:
+        linear-gradient(90deg, #080d09 15%, #101510dd 65%, #10151088),
+        linear-gradient(0deg, #101510, transparent 50%),
+        url("https://images.unsplash.com/photo-1519608487953-e999c86e7455")
+        center/cover;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.subtitle {
+    color: #36c66a;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 65px;
+    margin-bottom: 10px;
+}
+
+.hero h2 {
+    color: #36c66a;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    line-height: 1.7;
+    color: #bbbbbb;
+}
+
+.button {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 15px 25px;
+    background: #237a40;
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background: #36a65b;
+}
+
+/* РОЗДІЛИ */
+
+.about,
+.kirovo,
+.history {
+    padding: 90px 10%;
+    min-height: 250px;
+}
+
+.about h2,
+.kirovo h2,
+.history h2 {
+    color: #36c66a;
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+.about p,
+.kirovo p,
+.history p {
+    color: #bbbbbb;
+    line-height: 1.8;
+    max-width: 750px;
+}
+
+.kirovo {
+    background: #151f17;
+}
+
+/* КНОПКИ РАЙОНІВ */
+
+.map-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.map-buttons button {
+    background: #172b1c;
+    color: white;
+    border: 1px solid #36a65b;
+    padding: 15px 25px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-size: 15px;
+    border-radius: 5px;
+}
+
+.map-buttons button:hover {
+    background: #237a40;
+    transform: translateY(-2px);
+}
+
+/* ІНФОРМАЦІЯ ПРО РАЙОН */
+
+.district-info {
+    margin-top: 30px;
+    padding: 25px;
+    background: #080d09;
+    border-left: 3px solid #36c66a;
+    max-width: 600px;
+    border-radius: 5px;
+}
+
+.district-info h3 {
+    color: #36c66a;
+    margin-bottom: 15px;
+}
+
+/* КАРТА */
+
+.real-map {
+    margin-top: 35px;
+    border: 2px solid #244b30;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+#map {
+    width: 100%;
+    height: 500px;
+    border-radius: 8px;
+    z-index: 1;
+}
+
+/* ПІДВАЛ */
+
+footer {
+    background: #080d09;
+    padding: 30px;
+    text-align: center;
+    color: #888888;
+    line-height: 2;
+    border-top: 1px solid #244b30;
+}
+
+/* МОБІЛЬНА ВЕРСІЯ */
+
+@media (max-width: 700px) {
+    header {
+        height: auto;
+        padding: 20px;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .hero {
+        min-height: 500px;
+    }
+
+    .about,
+    .kirovo,
+    .history {
+        padding: 50px 7%;
+    }
+
+    #map {
+        height: 400px;
+    }
+}
+
+/* ФОТОГАЛЕРЕЯ */
+
+.gallery {
+    padding: 70px 8%;
+    background: #101510;
+    text-align: center;
+}
+
+.gallery h2 {
+    font-size: 32px;
+    color: #4caf50;
+    margin-bottom: 15px;
+}
+
+.gallery p {
+    color: #cccccc;
+    margin-bottom: 35px;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.gallery-item {
+    background: #1b241b;
+    border: 1px solid #304530;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.gallery-item:hover {
+    transform: translateY(-7px);
+    border-color: #4caf50;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+}
+
+.gallery-item h3 {
+    color: #eeeeee;
+    padding: 18px;
+    font-size: 19px;
+}
+
+/* АДАПТАЦІЯ ДЛЯ ТЕЛЕФОНІВ */
+
+@media (max-width: 768px) {
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-item img {
+        height: 210px;
+    }
+}
+
+/* АДАПТАЦІЯ ДЛЯ ТЕЛЕФОНІВ */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        padding: 15px;
+        gap: 15px;
+    }
+
+    .logo {
+        font-size: 21px;
+        text-align: center;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    nav a {
+        font-size: 14px;
+        padding: 8px;
+    }
+
+    .hero {
+        min-height: 400px;
+        padding: 40px 20px;
+    }
+
+    .hero-content h1 {
+        font-size: 32px;
+    }
+
+    .hero-content h2 {
+        font-size: 20px;
+    }
+
+    .hero-content p {
+        font-size: 15px;
+    }
+
+    .about,
+    .kirovo,
+    .history,
+    .gallery {
+        padding: 40px 20px;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-item img {
+        height: 220px;
+    }
+
+    .map-buttons {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .map-buttons button {
+        font-size: 14px;
+        padding: 10px 14px;
+    }
+
+    .real-map,
+    #map {
+        width: 100%;
+        height: 350px;
+    }
+
+    .district-info {
+        padding: 15px;
+    }
+
+    footer {
+        padding: 20px;
+        text-align: center;
+        font-size: 13px;
+    }
+
+    .lightbox {
+        padding: 10px;
+    }
+
+    .lightbox img {
+        max-width: 100%;
+        max-height: 80vh;
+    }
+
+    .lightbox-close {
+        top: 10px;
+        right: 15px;
+    }
+}

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Райони Олександрії</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">ОЛЕКСАНДРІЯ <span>| КІРОВО</span></div>
+
+    <nav>
+        <a href="index.html">Головна</a>
+        <a href="districts.html">Райони</a>
+        <a href="kirova.html">Кірово</a>
+        <a href="history.html">Історія</a>
+        <a href="gallery.html">Галерея</a>
+    </nav>
+</header>
+
+<main>
+
+    <section class="hero">
+        <div class="hero-content">
+            <div class="subtitle">НАШЕ МІСТО</div>
+            <h1>Райони Олександрії</h1>
+            <h2>Історія та території</h2>
+            <p>
+                Олександрія — місто з власною історією,
+                районами та особливою атмосферою.
+                Досліджуй місцевості на інтерактивній карті.
+            </p>
+        </div>
+    </section>
+
+    <section class="kirovo" id="district-map">
+
+        <h2>Райони міста</h2>
+
+        <p>
+            Обери район, щоб переглянути його розташування
+            та коротку інформацію.
+        </p>
+
+        <div class="map-buttons">
+            <button onclick="showDistrict('center')">Центр</button>
+            <button onclick="showDistrict('kirovo')">Кірово</button>
+            <button onclick="showDistrict('bam')">БАМ</button>
+            <button onclick="showDistrict('tinda')">Тинда</button>
+            <button onclick="showDistrict('peremoga')">Перемога</button>
+            <button onclick="showDistrict('rayon14')">14-й район</button>
+            <button onclick="showDistrict('rayon15')">15-й район</button>
+            <button onclick="showDistrict('school8')">8-а школа</button>
+        </div>
+
+        <div class="district-info" id="district-info">
+            <h3>Олександрія</h3>
+            <p>
+                Натисни на назву району, щоб побачити інформацію.
+            </p>
+        </div>
+
+        <div class="real-map">
+            <div id="map"></div>
+        </div>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 Олександрія | Кірово</p>
+    <p>Історія нашого міста — наша спадщина.</p>
+</footer>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>

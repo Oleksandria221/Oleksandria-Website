@@ -1,0 +1,158 @@
+```html
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Фотогалерея | Олександрія</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .gallery-item img {
+            cursor: pointer;
+            transition: transform 0.3s;
+        }
+
+        .gallery-item img:hover {
+            transform: scale(1.03);
+        }
+
+        .lightbox {
+            display: none;
+            position: fixed;
+            z-index: 9999;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.95);
+            justify-content: center;
+            align-items: center;
+            padding: 30px;
+        }
+
+        .lightbox img {
+            max-width: 90%;
+            max-height: 85vh;
+            object-fit: contain;
+            border-radius: 10px;
+        }
+
+        .lightbox-close {
+            position: absolute;
+            top: 20px;
+            right: 35px;
+            color: white;
+            font-size: 45px;
+            cursor: pointer;
+            background: none;
+            border: none;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">ОЛЕКСАНДРІЯ <span>| КІРОВО</span></div>
+
+    <nav>
+        <a href="index.html">Головна</a>
+        <a href="districts.html">Райони</a>
+        <a href="kirova.html">Кірово</a>
+        <a href="history.html">Історія</a>
+        <a href="gallery.html">Галерея</a>
+    </nav>
+</header>
+
+<main>
+
+    <section class="hero">
+        <div class="hero-content">
+            <div class="subtitle">НАШЕ МІСТО У ФОТОГРАФІЯХ</div>
+            <h1>Фотогалерея</h1>
+            <h2>Олександрія та Кірово</h2>
+            <p>
+                Фотографії вулиць, районів, архітектури
+                та різних куточків нашого міста.
+            </p>
+        </div>
+    </section>
+
+    <section class="gallery">
+        <h2>Олександрія</h2>
+        <p>Міські краєвиди та архітектура.</p>
+
+        <div class="gallery-grid">
+
+            <div class="gallery-item">
+                <img onclick="openLightbox(this)"
+                     src="https://images.unsplash.com/photo-1519608487953-e999c86e7455"
+                     alt="Міський пейзаж">
+                <h3>Міські краєвиди</h3>
+            </div>
+
+            <div class="gallery-item">
+                <img onclick="openLightbox(this)"
+                     src="https://images.unsplash.com/photo-1518005020951-eccb494ad742"
+                     alt="Архітектура">
+                <h3>Архітектура</h3>
+            </div>
+
+            <div class="gallery-item">
+                <img onclick="openLightbox(this)"
+                     src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df"
+                     alt="Вулиці міста">
+                <h3>Вулиці міста</h3>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="kirovo">
+        <h2>Кірово</h2>
+        <p>
+            Окремий розділ, присвячений місцевості Кірово.
+            Тут згодом можна буде розмістити історичні
+            та сучасні фотографії району.
+        </p>
+
+        <a href="kirova.html" class="button">Про Кірово</a>
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 Олександрія | Кірово</p>
+    <p>Історія нашого міста — наша спадщина.</p>
+</footer>
+
+<div class="lightbox" id="lightbox" onclick="closeLightbox()">
+    <button class="lightbox-close" aria-label="Закрити">&times;</button>
+    <img id="lightbox-image" src="" alt="Збільшене фото">
+</div>
+
+<script>
+    function openLightbox(image) {
+        const lightbox = document.getElementById("lightbox");
+        const lightboxImage = document.getElementById("lightbox-image");
+
+        lightboxImage.src = image.src;
+        lightbox.style.display = "flex";
+    }
+
+    function closeLightbox() {
+        document.getElementById("lightbox").style.display = "none";
+    }
+
+    document.addEventListener("keydown", function(event) {
+        if (event.key === "Escape") {
+            closeLightbox();
+        }
+    });
+
+    document.getElementById("lightbox-image").addEventListener("click", function(event) {
+        event.stopPropagation();
+    });
+</script>
+
+</body>
+</html>
+```
